@@ -1,4 +1,1 @@
-NovaTech — лабораторна №5. HTML без CSS.
-Запуск: py -m http.server 8000
-Відкрити http://localhost:8000/index.html
-Масштаб браузера: Ctrl+0.
+Лабораторна №6 (4 бали). Відкрийте index.html. Для публікації скопіюйте HTML, styles.css, images та media до репозиторію NovaTech. Перевірте Chrome та Edge. Медіазапити не використовуються.
